@@ -1,0 +1,125 @@
+/* Skeleton Loading */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.skeleton {
+  pointer-events: none;
+}
+
+.skeleton .skeleton-value,
+.skeleton .skeleton-label,
+.skeleton .skeleton-title,
+.skeleton .skeleton-badge,
+.skeleton .skeleton-email,
+.skeleton .skeleton-text,
+.skeleton .skeleton-price,
+.skeleton .skeleton-date,
+.skeleton .skeleton-code,
+.skeleton .skeleton-btn,
+.skeleton .skeleton-tab,
+.skeleton .skeleton-avatar {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 4px;
+}
+
+.stat-card.skeleton .skeleton-value {
+  height: 2.5rem;
+  width: 60%;
+  margin: 0 auto 0.5rem;
+}
+
+.stat-card.skeleton .skeleton-label {
+  height: 0.9rem;
+  width: 80%;
+  margin: 0 auto;
+}
+
+.order-card.skeleton .skeleton-title {
+  height: 1.25rem;
+  width: 40%;
+}
+
+.order-card.skeleton .skeleton-badge {
+  height: 1.5rem;
+  width: 6rem;
+  border-radius: 20px;
+}
+
+.order-card.skeleton .skeleton-email {
+  height: 0.9rem;
+  width: 50%;
+  margin-bottom: 0.5rem;
+}
+
+.order-card.skeleton .skeleton-text {
+  height: 0.9rem;
+  width: 100%;
+  margin-bottom: 0.5rem;
+}
+
+.order-card.skeleton .skeleton-text.short {
+  width: 70%;
+  margin-bottom: 1rem;
+}
+
+.order-card.skeleton .skeleton-price {
+  height: 1rem;
+  width: 5rem;
+}
+
+.order-card.skeleton .skeleton-date {
+  height: 0.9rem;
+  width: 6rem;
+}
+
+.skeleton .skeleton-code {
+  height: 1.5rem;
+  width: 100px;
+  border-radius: 6px;
+}
+
+.skeleton .skeleton-btn {
+  border-radius: 8px;
+}
+
+.skeleton .skeleton-tab {
+  height: 44px;
+  width: 100px;
+}
+
+.skeleton .skeleton-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.user-card.skeleton .user-info .skeleton-title {
+  width: 120px;
+  height: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.user-card.skeleton .user-info .skeleton-text {
+  width: 180px;
+  height: 0.85rem;
+}
+
+.user-card.skeleton .user-meta .skeleton-date {
+  width: 100px;
+  height: 0.75rem;
+}
+
+@media (max-width: 768px) {
+  .stat-card.skeleton .skeleton-value {
+    height: 1.25rem;
+  }
+
+  .stat-card.skeleton .skeleton-label {
+    height: 0.65rem;
+  }
+}

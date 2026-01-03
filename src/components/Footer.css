@@ -1,0 +1,18 @@
+.footer {
+  background: transparent;
+  padding: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.footer-falling {
+  height: 300px;
+  width: 100%;
+  position: relative;
+}
+
+@media (max-width: 768px) {
+  .footer-falling {
+    height: 250px;
+  }
+}

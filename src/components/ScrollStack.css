@@ -1,0 +1,18 @@
+.scroll-stack-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.scroll-stack-container {
+  position: sticky;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.scroll-stack-item {
+  position: absolute;
+  width: calc(100% - 4rem);
+  will-change: transform;
+}

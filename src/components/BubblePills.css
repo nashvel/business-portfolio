@@ -1,0 +1,84 @@
+.bubble-pills {
+  width: 100%;
+  padding: 60px 0;
+}
+
+.bubble-pills .pill-list {
+  list-style: none;
+  margin: 0;
+  padding: 0 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  row-gap: 16px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  justify-content: center;
+}
+
+.bubble-pills .pill-col {
+  display: flex;
+  justify-content: center;
+  flex: 0 0 calc(100% / 3);
+}
+
+.bubble-pills .pill-link {
+  --pill-bg: rgba(255, 255, 255, 0.1);
+  --pill-color: #f5f5f5;
+  --item-rot: 0deg;
+  --hover-bg: #f3f4f6;
+  --hover-color: #111;
+
+  width: 100%;
+  min-height: 100px;
+  padding: clamp(1.2rem, 2.5vw, 3rem) clamp(1rem, 2vw, 2rem);
+  font-size: clamp(1rem, 2vw, 1.5rem);
+  font-weight: 500;
+  border-radius: 999px;
+  background: var(--pill-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: var(--pill-color);
+  text-decoration: none;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+.bubble-pills .pill-link:hover {
+  background: var(--hover-bg);
+  color: var(--hover-color);
+  border-color: transparent;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+}
+
+@media (min-width: 900px) {
+  .bubble-pills .pill-link {
+    transform: rotate(var(--item-rot));
+  }
+  .bubble-pills .pill-link:hover {
+    transform: rotate(var(--item-rot)) scale(1.06);
+  }
+}
+
+.bubble-pills .pill-label {
+  display: inline-block;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 899px) {
+  .bubble-pills { padding: 40px 0; }
+  .bubble-pills .pill-list { row-gap: 12px; padding: 0 16px; }
+  .bubble-pills .pill-col { flex: 0 0 100%; }
+  .bubble-pills .pill-link { min-height: 60px; }
+  .bubble-pills .pill-link:hover { transform: scale(1.03); }
+}
+
+@media (min-width: 600px) and (max-width: 899px) {
+  .bubble-pills .pill-col { flex: 0 0 50%; }
+}
